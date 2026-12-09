@@ -1,6 +1,6 @@
 # Hi, I'm Yasin 👋
 
-4th-year Computer Science student at Vizja University, based in Turkey.
+4th-year Computer Science student at Vizja University
 
 ## 🚀 Projects
 
